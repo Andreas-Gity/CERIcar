@@ -1,0 +1,1 @@
+<div id="bandeau-notification" class="alert alert-cericar-idle mb-4" role="alert"></div>

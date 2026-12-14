@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Charte graphique CERICar — Dark Mode Violet
+   ========================================================================== */
+
+:root {
+    --tw-bg-page: #090015;
+    --tw-surface: #130426;
+    --tw-surface-hover: #1b0736;
+    --tw-border: #2a124a;
+    --tw-text-main: #cfc4e0;
+    --tw-text-muted: #9687b0;
+    --tw-primary: #b08fec;
+    --tw-primary-hover: #9d76e3;
+    --tw-secondary: #811997;
+    --tw-radius: 0.5rem;
+}
+
+/* ==========================================================================
+   1. Base & Mise en page globale
+   ========================================================================== */
+
+body {
+    background-color: var(--tw-bg-page);
+    color: var(--tw-text-main);
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.text-primary {
+    color: var(--tw-primary) !important;
+}
+
+/* ==========================================================================
+   2. Header & Footer
+   ========================================================================== */
+
+.cericar-header {
+    background-color: var(--tw-surface);
+    border-bottom: 1px solid var(--tw-border);
+    padding: 1.5rem 0;
+}
+
+.cericar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 44px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.cericar-nav-link {
+    color: var(--tw-text-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.cericar-nav-link:hover {
+    color: #ffffff;
+}
+
+.cericar-nav-btn {
+    background-color: var(--tw-primary);
+    color: #090015;
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 0.5rem 1.1rem;
+    border-radius: var(--tw-radius);
+}
+
+.cericar-footer {
+    background-color: var(--tw-surface);
+    border-top: 1px solid var(--tw-border);
+    padding: 2.5rem 0 1.5rem;
+}
+
+/* ==========================================================================
+   3. Page d'accueil — Section Hero
+   ========================================================================== */
+
+.badge-hero {
+    background-color: var(--tw-border);
+    border: 1px solid var(--tw-secondary);
+    color: var(--tw-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+
+}
+
+.hero-image {
+    border-radius: var(--tw-radius);
+    object-fit: cover;
+    width: 100%;
+}
+
+/* ==========================================================================
+   4. Cartes & Badges de voyages
+   ========================================================================== */
+
+.card-voyage {
+    background-color: var(--tw-surface);
+    border: 1px solid var(--tw-border);
+    border-radius: var(--tw-radius);
+    color: var(--tw-text-main);
+}
+
+.card-voyage:hover {
+    background-color: var(--tw-surface-hover);
+    border-color: var(--tw-secondary);
+}
+
+.card-complet {
+    background-color: #0e021d;
+    opacity: 0.65;
+}
+
+.badge {
+    font-weight: 600;
+    padding: 0.4em 0.75em;
+}
+
+.badge.bg-success {
+    background-color: rgba(16, 185, 129, 0.18) !important;
+    color: #6ee7b7 !important;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.badge.bg-danger {
+    background-color: rgba(239, 68, 68, 0.18) !important;
+    color: #fca5a5 !important;
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.badge.bg-warning {
+    background-color: rgba(245, 158, 11, 0.18) !important;
+    color: #fcd34d !important;
+    border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+/* ==========================================================================
+   5. Alertes & Bandeau de notifications
+   ========================================================================== */
+
+.alert {
+    border-radius: var(--tw-radius);
+}
+
+#bandeau-notification {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.alert-cericar-idle {
+    background-color: var(--tw-surface);
+    border: 1px solid var(--tw-border);
+    color: var(--tw-text-muted);
+}
+
+.alert-success {
+    background-color: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    color: #6ee7b7;
+}
+
+.alert-warning {
+    background-color: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    color: #fde68a;
+}
+
+.alert-danger {
+    background-color: rgba(239, 68, 68, 0.14);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    color: #fca5a5;
+}
+
+/* ==========================================================================
+   6. Responsive
+   ========================================================================== */
+
+@media (max-width: 767.98px) {
+    #cericarNavbar .navbar-nav {
+        border-top: 1px solid var(--tw-border);
+        margin-top: 0.9rem;
+        padding-bottom: 0.5rem;
+    }
+
+    #cericarNavbar .cericar-nav-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
