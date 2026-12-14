@@ -21,13 +21,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'prenom')->textInput([
                             'placeholder' => 'Ex : Jean',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'nom')->textInput([
                             'placeholder' => 'Ex : Dupont',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -36,13 +36,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'pseudo')->textInput([
                             'placeholder' => 'Choisissez un pseudo',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'mail')->input('email', [
                             'placeholder' => 'jean.dupont@email.fr',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -51,13 +51,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'pass')->passwordInput([
                             'placeholder' => '••••••••',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'pass_confirm')->passwordInput([
                             'placeholder' => '••••••••',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -66,13 +66,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'permis')->textInput([
                             'placeholder' => 'Ex : 111222333444',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'photo')->textInput([
                             'placeholder' => 'https://...',
-                            'class' => 'form-control bg-white text-light border-secondary',
+                            'class' => 'form-control bg-white text-dark border-secondary',
                         ]) ?>
                     </div>
                 </div>

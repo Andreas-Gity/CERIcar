@@ -19,13 +19,13 @@ $this->title = 'Connexion — CERICar';
 
                 <?= $form->field($model, 'pseudo')->textInput([
                     'placeholder' => 'Votre pseudo',
-                    'class' => 'form-control bg-white text-light border-secondary',
+                    'class' => 'form-control bg-white text-dark border-secondary',
                     'autofocus' => true,
                 ]) ?>
 
                 <?= $form->field($model, 'pass')->passwordInput([
                     'placeholder' => '••••••••',
-                    'class' => 'form-control bg-white text-light border-secondary',
+                    'class' => 'form-control bg-white text-dark border-secondary',
                 ]) ?>
 
                 <div class="d-grid mt-4">

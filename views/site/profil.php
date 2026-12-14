@@ -31,7 +31,7 @@ $photoUrl = $user->photo;
                         <?php endif; ?>
                     </div>
 
-                    <div class="text-muted small mt-1">
+                    <div class="text-secondary small mt-1">
                         E-mail : <span class="text-light"><?= Html::encode($user->mail) ?></span>
                         <?php if ($user->estConducteur()): ?>
                             <span class="mx-2"> | </span>
@@ -54,7 +54,7 @@ $photoUrl = $user->photo;
 
     <?php if (empty($reservations)): ?>
         <div class="card card-voyage p-4 text-center">
-            <p class="text-muted mb-3">Vous n'avez encore réservé aucun voyage.</p>
+            <p class="text-secondary mb-3">Vous n'avez encore réservé aucun voyage.</p>
         </div>
     <?php else: ?>
         <?php foreach ($reservations as $resa): ?>
@@ -77,22 +77,22 @@ $photoUrl = $user->photo;
                             <span class="text-primary mx-1">-></span>
                             <?= Html::encode($t->arrivee) ?>
                         </div>
-                        <div class="text-muted small mt-1">
+                        <div class="text-secondary small mt-1">
                             Départ à <span class="text-light"><?= Html::encode($v->heuredepart) ?>h</span>
                              | Arrivée estimée à <span class="text-primary"><?= $arriveeFormatee ?></span>
                             (<?= Html::encode($t->distance) ?> km)
                         </div>
-                        <div class="text-muted small">
+                        <div class="text-secondary small">
                             Conducteur : <span class="text-light fw-medium"><?= Html::encode($v->conducteurRel->pseudo ?? 'Inconnu') ?></span>
                         </div>
                     </div>
 
                     <div class="col-12 col-md-4 text-md-center">
                         <?php if (!empty($v->contraintes)): ?>
-                            <div class="small text-muted">Contraintes</div>
+                            <div class="small fw-bold">Contraintes</div>
                             <span class="text-light small"><?= Html::encode($v->contraintes) ?></span>
                         <?php else: ?>
-                            <span class="text-muted small fst-italic">Aucune contrainte</span>
+                            <span class="text-secondary small fst-italic">Aucune contrainte</span>
                         <?php endif; ?>
                     </div>
 
@@ -138,7 +138,7 @@ $photoUrl = $user->photo;
                                     <span class="text-primary mx-1">-></span>
                                     <?= Html::encode($t->arrivee) ?>
                                 </div>
-                                <div class="text-muted small mt-1">
+                                <div class="text-secondary small mt-1">
                                     Départ à <span class="text-light"><?= Html::encode($v->heuredepart) ?>h</span>
                                     | Tarif : <span class="text-light"><?= Html::encode($v->tarif) ?> €/km</span>
                                     | Bagages max : <span class="text-light"><?= Html::encode($v->nbbagage) ?></span>
@@ -146,9 +146,9 @@ $photoUrl = $user->photo;
                             </div>
 
                             <div class="col-12 col-md-4">
-                                <div class="small text-muted mb-1">Passagers inscrits :</div>
+                                <div class="small fw-bold mb-1">Passagers inscrits :</div>
                                 <?php if (empty($resasVoyage)): ?>
-                                    <span class="text-muted small">Aucune réservation pour l'instant</span>
+                                    <span class="text-secondary small">Aucune réservation pour l'instant</span>
                                 <?php else: ?>
                                     <div class="d-flex flex-wrap gap-1">
                                         <?php foreach ($resasVoyage as $r): ?>

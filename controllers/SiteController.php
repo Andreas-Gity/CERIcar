@@ -110,7 +110,6 @@ class SiteController extends Controller
                     'success' => true,
                     'message' => 'Inscription réussie ! Bienvenue sur CERICar, ' . $internaute->pseudo . '.',
                     'type' => 'success',
-                    'headerHtml' => $this->renderPartial('//layouts/_header'),
                 ]);
             }
 
