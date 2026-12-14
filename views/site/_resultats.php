@@ -14,7 +14,7 @@ use yii\helpers\Url;
             <h2 class="h4 mb-0">
                 Résultats pour <?= Html::encode($model->depart) ?> -> <?= Html::encode($model->arrivee) ?>
                 <?php if ($trajet !== null): ?>
-                </br></br><span class="text-muted small fs-5">Distance direct : <?= Html::encode($trajet->distance) ?> km</span>
+                </br></br><span class="text-secondary small fs-5">Distance direct : <?= Html::encode($trajet->distance) ?> km</span>
                 <?php endif; ?>
             </h2>
         </div>
@@ -62,20 +62,20 @@ use yii\helpers\Url;
                                 <span>-></span>
                                 Arrivée à <?= Html::encode($arriveeFormatee) ?>
                             </div>
-                            <div class="text-muted small mt-1">
+                            <div class="text-secondary small mt-1">
                                 Conducteur : <span class="text-light fw-medium"><?= Html::encode($premier->conducteurRel->pseudo ?? 'Inconnu') ?></span>
                             </div>
                         </div>
 
                         <!-- Colonne MILIEU-->
                         <div class="col-12 col-md-4 text-md-center">
-                            <div class="text-muted fw-semibold mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em;">
+                            <div class=" fw-bold mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em;">
                                 Contraintes
                             </div>
                             <?php if (!empty( $premier->contraintes)): ?>
                                 <span class="text-light small"><?= Html::encode($premier->contraintes) ?></span>
                             <?php else: ?>
-                                <span class="text-muted small">Aucune contrainte</span>
+                                <span class="text-secondary small">Aucune contrainte</span>
                             <?php endif; ?>
                         </div>
 
@@ -83,7 +83,7 @@ use yii\helpers\Url;
                         <div class="col-12 col-md-4 d-flex flex-row flex-md-column gap-2">
                             <div class="fw-bold fs-4 text-primary">
                                 <?= Html::encode($prixTotal) ?> €
-                                <span class="text-muted fs-6 fw-normal">total (<?= Html::encode($premier->tarif) ?>€/km)</span>
+                                <span class="text-secondary fs-6 fw-normal">total (<?= Html::encode($premier->tarif) ?>€/km)</span>
                             </div>
 
                             <?php if ($estComplet): ?>
@@ -128,11 +128,11 @@ use yii\helpers\Url;
                                 </span>
                             </div>
 
-                            <div class="text-muted small mt-1">
+                            <div class="text-secondary small mt-1">
                                 Distance totale : <span class="text-light"><?= Html::encode($distanceTotale) ?> km</span>
                             </div>
 
-                            <ul class="list-unstyled small text-muted mt-2 mb-0 ps-2 border-start border-primary">
+                            <ul class="list-unstyled small text-secondary mt-2 mb-0 ps-2 border-start border-primary">
                                 <?php foreach ($itineraire as $etape): ?>
                                     <li>
                                         <?= Html::encode($etape->trajetRel->depart) ?> -> <?= Html::encode($etape->trajetRel->arrivee) ?>
@@ -143,14 +143,14 @@ use yii\helpers\Url;
                         </div>
 
                         <div class="col-12 col-md-4 text-md-center">
-                            <div class="text-muted fw-semibold mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em;">
+                            <div class="text-secondary fw-semibold mb-1" style="font-size: 0.72rem; letter-spacing: 0.05em;">
                                 Contraintes
                             </div>
                             <div class="small text-light">
                                 <?php foreach ($itineraire as $etape): ?>
                                     <div>
-                                        <span class="text-muted"><?= Html::encode($etape->trajetRel->depart) ?> -> <?= Html::encode($etape->trajetRel->arrivee) ?> :</span>
-                                        <?= !empty($etape->contraintes) ? Html::encode($etape->contraintes) : '<span class="text-muted">Aucune</span>' ?>
+                                        <span class="text-secondary"><?= Html::encode($etape->trajetRel->depart) ?> -> <?= Html::encode($etape->trajetRel->arrivee) ?> :</span>
+                                        <?= !empty($etape->contraintes) ? Html::encode($etape->contraintes) : '<span class="text-secondary">Aucune</span>' ?>
                                     </div>
                                 <?php endforeach; ?>
                             </div>
@@ -160,7 +160,7 @@ use yii\helpers\Url;
                         <div class="col-12 col-md-4 d-flex flex-row flex-md-column gap-2">
                             <div class="fw-bold fs-4 text-primary">
                                 <?= Html::encode($prixTotal) ?> €
-                                <span class="text-muted fs-6 fw-normal">total</span>
+                                <span class="text-secondary fs-6 fw-normal">total</span>
                             </div>
 
                             <?php if ($estComplet): ?>

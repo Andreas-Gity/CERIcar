@@ -53,7 +53,7 @@ if ($rechercheEffectuee) {
         </div>
 
         <div class="col-6 col-md-2 d-grid">
-            <?= Html::submitButton('Rechercher', ['class' => 'btn btn-cericar']) ?>
+            <?= Html::submitButton('Rechercher', ['class' => 'btn text-white border-white']) ?>
         </div>
 
     <?php ActiveForm::end(); ?>

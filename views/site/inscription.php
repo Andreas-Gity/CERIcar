@@ -9,7 +9,7 @@ $this->title = 'Inscription — CERICar';
     <div class="col-12 col-md-8 col-lg-6">
         <div id="zone-inscription" class="card card-voyage p-4">
             <h2 class="text-white fw-bold h4 mb-1">Créer un compte CERICar</h2>
-            <p class="text-muted small mb-4">Rejoignez la communauté pour réserver ou proposer vos trajets.</p>
+            <p class="text-secondary small mb-4">Rejoignez la communauté pour réserver ou proposer vos trajets.</p>
 
             <?php $form = ActiveForm::begin([
                 'id' => 'form-inscription',
@@ -21,13 +21,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'prenom')->textInput([
                             'placeholder' => 'Ex : Jean',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'nom')->textInput([
                             'placeholder' => 'Ex : Dupont',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -36,13 +36,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'pseudo')->textInput([
                             'placeholder' => 'Choisissez un pseudo',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'mail')->input('email', [
                             'placeholder' => 'jean.dupont@email.fr',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -51,13 +51,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'pass')->passwordInput([
                             'placeholder' => '••••••••',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'pass_confirm')->passwordInput([
                             'placeholder' => '••••••••',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -66,13 +66,13 @@ $this->title = 'Inscription — CERICar';
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'permis')->textInput([
                             'placeholder' => 'Ex : 111222333444',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                     <div class="col-12 col-md-6">
                         <?= $form->field($model, 'photo')->textInput([
                             'placeholder' => 'https://...',
-                            'class' => 'form-control bg-dark text-light border-secondary',
+                            'class' => 'form-control bg-white text-light border-secondary',
                         ]) ?>
                     </div>
                 </div>
@@ -84,7 +84,7 @@ $this->title = 'Inscription — CERICar';
             <?php ActiveForm::end(); ?>
 
             <div class="text-center mt-3">
-                <span class="text-muted small">Déjà inscrit ?</span>
+                <span class="text-secondary small">Déjà inscrit ?</span>
                 <?= Html::a('Se connecter', ['/site/login'], ['class' => 'text-primary small fw-semibold text-decoration-none ms-1']) ?>
             </div>
         </div>

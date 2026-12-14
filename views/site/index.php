@@ -12,7 +12,7 @@ $this->title = 'CERICar — Le covoiturage simple et rapide';
         <h1 class="display-6 fw-bold mb-3">
             Partagez la route, <span class="text-primary">divisez les frais.</span>
         </h1>
-        <p class="text-muted">
+        <p>
             Trouvez un trajet direct en quelques secondes parmi des centaines de départs partout en France. Simple, économique et sans prise de tête.
         </p>
     </div>

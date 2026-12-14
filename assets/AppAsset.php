@@ -30,10 +30,10 @@ class AppAsset extends AssetBundle
         'css/site.css',
     ];
     public $js = [
-        'js/color-mode.js',
         'js/recherche.js',
-        'js/authentification.js',
+        'js/session.js',
         'js/reservation.js',
+        'js/proposition.js'
     ];
     public $jsOptions = [
         'position' => View::POS_HEAD,

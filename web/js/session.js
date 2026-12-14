@@ -80,28 +80,3 @@ $(document).on('beforeSubmit', '#form-inscription', function (e) {
 });
 
 
-$(document).on('beforeSubmit', '#form-proposer', function (e) {
-    e.preventDefault();
-    let $form = $(this);
-
-    $.ajax({
-        url: $form.attr('action'),
-        type: 'POST',
-        data: $form.serialize(),
-        dataType: 'json',
-        success: function (res) {
-            afficherNotification(res.message, res.type);
-
-            if (res.success) {
-                setTimeout(function () {
-                    window.location.href = window.location.pathname + '?r=site/profil';
-                }, 900);
-            }
-        },
-        error: function () {
-            afficherNotification('Erreur serveur lors de la publication du trajet.', 'danger');
-        }
-    });
-
-    return false;
-});
