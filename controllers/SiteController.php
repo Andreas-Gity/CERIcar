@@ -242,35 +242,42 @@ class SiteController extends Controller
             ]);
         }
 
-        $voyageId = (int) Yii::$app->request->post('voyage_id');
+        $voyageIds = explode(',', (string) Yii::$app->request->post('voyage_ids', ''));
         $nbPlaces = (int) Yii::$app->request->post('nb_places', 1);
         $userId   = (int) Yii::$app->user->id;
+        $placesMin = 10000;
 
-        $voyage = Voyage::findOne($voyageId);
-        $placesRestantes = $voyage->getPlacesRestantes();
+        foreach($voyageIds as $vid){
+            $voyage = Voyage::findOne($vid);
+            $placesRestantes = $voyage->getPlacesRestantes();
 
-        if ($voyage === null || $nbPlaces < 1) {
-            return $this->asJson([
-                'success' => false,
-                'message' => 'Voyage introuvable ou nombre de places invalide.',
-                'type'    => 'danger',
-            ]);
-        }
+            if ($voyage === null || $nbPlaces < 1 || $placesRestantes < $nbPlaces) {
+                return $this->asJson([
+                    'success' => false,
+                    'message' => 'Voyage introuvable ou nombre de places invalide.',
+                    'type'    => 'danger',
+                ]);
+            }
 
-        if (Reservation::reserver($voyageId, $userId, $nbPlaces)) {
-            return $this->asJson([
-                'success'         => true,
-                'message'         => 'Réservation confirmée (' . $nbPlaces . ' place(s)) ! Retrouvez ce trajet dans votre profil.',
-                'type'            => 'success',
-                'placesRestantes' => $placesRestantes - $nbPlaces,
-            ]);
+            $placesMin = min($placesMin, $placesRestantes - $nbPlaces);
+
+            if (!Reservation::reserver((int) $vid, $userId, $nbPlaces)) {
+                return $this->asJson([
+                    'success' => false,
+                    'message' => 'Erreur lors de l\'enregistrement de la réservation.',
+                    'type'    => 'danger',
+                ]);
+            }
         }
 
         return $this->asJson([
-            'success' => false,
-            'message' => 'Erreur lors de l\'enregistrement de la réservation.',
-            'type'    => 'danger',
+            'success'         => true,
+            'message'         => 'Réservation confirmée (' . $nbPlaces . ' place(s)) ! Retrouvez ce trajet dans votre profil.',
+            'type'            => 'success',
+            'placesRestantes' => $placesMin,
         ]);
+
+        
     }
 
     public function actionProfil(){

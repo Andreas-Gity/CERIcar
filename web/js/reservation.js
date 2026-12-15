@@ -9,7 +9,7 @@ $(document).on('click', '.btn-reserver', function () {
         url: $btn.data('url'),
         type: 'POST',
         data: {
-            voyage_id: $btn.data('voyage-id'),
+            voyage_ids: $btn.attr('data-voyage-ids'),
             nb_places: $btn.data('nb-places'),
         },
         dataType: 'json',
@@ -27,7 +27,7 @@ $(document).on('click', '.btn-reserver', function () {
                     $badge.text(reponse.placesRestantes + ' place(s) dispo');
                 }
 
-                $btn.replaceWith('<span class="badge bg-success">Réservé ✓</span>');
+                $btn.replaceWith('<span class="badge bg-success">Réservé</span>');
             } else {
                 $btn.prop('disabled', false);
             }
