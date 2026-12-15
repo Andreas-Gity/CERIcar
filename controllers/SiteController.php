@@ -168,7 +168,7 @@ class SiteController extends Controller
             ]);
         }
 
-        return $this->render('index');
+        return $this->goHome();
     }
 
     public function actionRecherche(){
@@ -244,7 +244,7 @@ class SiteController extends Controller
 
         $voyageIds = explode(',', (string) Yii::$app->request->post('voyage_ids', ''));
         $nbPlaces = (int) Yii::$app->request->post('nb_places', 1);
-        $userId   = (int) Yii::$app->user->id;
+        $userId   = Yii::$app->user->id;
         $placesMin = 10000;
 
         foreach($voyageIds as $vid){
