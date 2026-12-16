@@ -83,13 +83,15 @@ class Voyage extends ActiveRecord
             ->andWhere(['not in', 'trajet.arrivee', $villesVisitees])
             ->andWhere(['>=', 'voyage.heuredepart', (int) ceil($heureMin)])
             ->all();
-
+            
         $resultat = [];
 
         foreach ($prochaineVoyages as $v){
+            /*
             if($v->getPlacesRestantes() < $nbVoyageurs){
                 continue;
             }
+            */
 
             $heureArrivee = $v->heuredepart + ($v->trajetRel->distance / 60);
 

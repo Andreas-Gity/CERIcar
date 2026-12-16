@@ -8,7 +8,7 @@ use yii\helpers\Url;
 
 ?>
 
-<div id="bloc-resultats-ajax">
+<div>
     <?php if (!empty($voyages)): ?>
         <div class="mb-3 align-items-center">
             <h2 class="h4 mb-0">
@@ -28,7 +28,7 @@ use yii\helpers\Url;
 
             $prixTotal = 0;
             $distanceTotale = 0;
-            $placesMin = PHP_INT_MAX;
+            $placesMin = 100000;
             $idsVoyages = [];
             $estMonTrajet = false;
 

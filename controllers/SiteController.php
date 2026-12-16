@@ -242,7 +242,7 @@ class SiteController extends Controller
             ]);
         }
 
-        $voyageIds = explode(',', (string) Yii::$app->request->post('voyage_ids', ''));
+        $voyageIds = explode(',', Yii::$app->request->post('voyage_ids', ''));
         $nbPlaces = (int) Yii::$app->request->post('nb_places', 1);
         $userId   = Yii::$app->user->id;
         $placesMin = 10000;
